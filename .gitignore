@@ -1,0 +1,31 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Uploaded files
+upload/*
+
+# Local database
+user_data.db
+
+# Local database and detection history
+user_data.db
+detection_history.csv
+# Generated audio files
+static/audio/*.mp3
+
+# Generated and uploaded currency images
+static/images/*.jpg
+static/images/*.jpeg
+static/images/*.png
