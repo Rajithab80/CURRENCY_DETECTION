@@ -74,6 +74,24 @@ A web-based application that uses Convolutional Neural Networks (CNN) to identif
 
 7. Open `http://127.0.0.1:5000` in your browser.
 
+## Application Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+### Currency Upload
+
+![Upload Page](screenshots/upload.png)
+
+### Genuine Currency Prediction
+
+![Genuine Result](screenshots/genuine-result.png)
+
+### Fake Currency Prediction
+
+![Fake Result](screenshots/fake-result.png)
+
 ## Author
 
 **Rajitha B.**
